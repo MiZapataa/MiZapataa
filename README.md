@@ -26,7 +26,7 @@ Full Stack Developer with a **Technical Degree in Software Analysis & Developmen
 | :--- | :--- |
 | **Frontend** | ![JavaScript](https://img.shields.io/badge/JavaScript-18181B?style=flat-square&logo=javascript&logoColor=F7DF1E) ![React](https://img.shields.io/badge/React-18181B?style=flat-square&logo=react&logoColor=61DAFB) ![Angular](https://img.shields.io/badge/Angular-18181B?style=flat-square&logo=angular&logoColor=DD0031) |
 | **Backend** | ![PHP](https://img.shields.io/badge/PHP-18181B?style=flat-square&logo=php&logoColor=777BB4) ![Laravel](https://img.shields.io/badge/Laravel-18181B?style=flat-square&logo=laravel&logoColor=FF2D20) ![Node.js](https://img.shields.io/badge/Node.js-18181B?style=flat-square&logo=nodedotjs&logoColor=5FA04E) ![C#](https://img.shields.io/badge/C%23-18181B?style=flat-square&logo=dotnet&logoColor=512BD4) ![Java](https://img.shields.io/badge/Java-18181B?style=flat-square&logo=openjdk&logoColor=ED8B00) |
-| **Database & Tools** | ![MySQL](https://img.shields.io/badge/MySQL-18181B?style=flat-square&logo=mysql&logoColor=4479A1) ![Git](https://img.shields.io/badge/Git-18181B?style=flat-square&logo=git&logoColor=F05032) |
+| **Data, Cloud & DevOps** | ![MySQL](https://img.shields.io/badge/MySQL-18181B?style=flat-square&logo=mysql&logoColor=4479A1) ![AWS](https://img.shields.io/badge/AWS-18181B?style=flat-square&logo=icloud&logoColor=FF9900) ![CI/CD](https://img.shields.io/badge/CI%2FCD-18181B?style=flat-square&logo=githubactions&logoColor=2088FF) ![Git](https://img.shields.io/badge/Git-18181B?style=flat-square&logo=git&logoColor=F05032) |
 
 ---
 
